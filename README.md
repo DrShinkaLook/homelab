@@ -1,10 +1,12 @@
-# 🖥️ My Homelab
+# 🖥️ Kobi's Homelab
 
 Break was coming up, and instead of doomscrolling and sending out job and internship applications all day, I wanted to spend my time on something that actually makes me happy. Meanwhile I had a closet full of servers and workstations just taking up space, and my parents needed somewhere to store their stuff. So I ran Ethernet all the way up to my room, drilling through the attic framing and down into my wall, and started building.
 
 I'm doing this to learn Linux, stop paying for streaming, and actually put these machines to use. Some of this hardware used to be part of the 18-node setup on my resume. I had to shut it all down and wipe it because we were moving... and then we never moved. So here I am, back at it. The goal is to build my own datacenter, and maybe one day own a real one.
 
 ## 📸 The Setup
+
+![Homelab map](homelab-diagram.png)
 
 ![The setup](setup.jpg)
 *OptiPlexes stacked up, the laptop I run everything from, and the switch*
@@ -48,6 +50,7 @@ I'm doing this to learn Linux, stop paying for streaming, and actually put these
 ## ✅ Running Now
 
 - **Ubuntu Server** on the P520
+- **Proxmox VE** hypervisor on the Tower (OptiPlex)
 - **Jellyfin** with NVIDIA hardware transcoding
 - **Tunarr** for live-TV-style movie channels
 - **Docker Compose** with GPU passthrough
@@ -70,3 +73,4 @@ I'm doing this to learn Linux, stop paying for streaming, and actually put these
 ## 📓 Build Logs
 
 - [Day 1 — P520 GPU media server](logs/day-01.md)
+- [Day 2 — Tower: Proxmox on the OptiPlex](logs/day-02.md)
