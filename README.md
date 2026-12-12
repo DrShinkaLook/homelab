@@ -51,6 +51,9 @@ I'm doing this to learn Linux, stop paying for streaming, and actually put these
 
 - **Ubuntu Server** on the P520
 - **Proxmox VE** hypervisor on the Tower (OptiPlex)
+- **V.I.S.I.O.N** dashboard (Homepage) with live stats from Glances
+- **Prometheus + Grafana** monitoring with 15 days of history
+- **Uptime Kuma** uptime alerts + status page
 - **Jellyfin** with NVIDIA hardware transcoding
 - **Tunarr** for live-TV-style movie channels
 - **Docker Compose** with GPU passthrough
@@ -59,7 +62,8 @@ I'm doing this to learn Linux, stop paying for streaming, and actually put these
 
 ## 🗺️ Roadmap
 
-- [ ] Control tower (dashboard, uptime monitoring, reverse proxy)
+- [x] Control tower: dashboard + uptime monitoring
+- [ ] Reverse proxy
 - [ ] Network-wide ad blocking
 - [ ] Home Assistant + Obsidian sync
 - [ ] NAS + 3-2-1 backups
@@ -74,3 +78,4 @@ I'm doing this to learn Linux, stop paying for streaming, and actually put these
 
 - [Day 1 — P520 GPU media server](logs/day-01.md)
 - [Day 2 — Tower: Proxmox on the OptiPlex](logs/day-02.md)
+- [Day 3 — V.I.S.I.O.N: monitoring + dashboard](logs/day-03.md)
