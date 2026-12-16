@@ -55,23 +55,24 @@ I'm doing this to learn Linux, stop paying for streaming, and actually put these
 - **Prometheus + Grafana** monitoring with 15 days of history
 - **Uptime Kuma** uptime alerts + status page
 - **Jellyfin** with NVIDIA hardware transcoding
+- **TV box**: an old POS terminal turned Jellyfin kiosk
 - **Tunarr** for live-TV-style movie channels
 - **Docker Compose** with GPU passthrough
 - **Tailscale** for secure remote access
-- Hardened: firewall, key-only access, auto updates
+- Hardened: firewall, SSH keys, least-privilege users
 
 ## 🗺️ Roadmap
 
 - [x] Control tower: dashboard + uptime monitoring
 - [ ] Reverse proxy
 - [ ] Network-wide ad blocking
-- [ ] Home Assistant + Obsidian sync
+- [ ] Home Assistant
 - [ ] NAS + 3-2-1 backups
 - [ ] Immich (my own Google Photos)
 - [ ] Security cameras
 - [ ] Proxmox lab + self-hosted web server
 - [ ] Learning cluster on the micro PCs
-- [ ] Local AI assistant ("Kobai")
+- [ ] Local AI assistant ("Kobai"), testing on the gaming PC
 - [ ] Make it look cool 😎
 
 ## 📓 Build Logs
@@ -79,3 +80,4 @@ I'm doing this to learn Linux, stop paying for streaming, and actually put these
 - [Day 1 — P520 GPU media server](logs/day-01.md)
 - [Day 2 — Tower: Proxmox on the OptiPlex](logs/day-02.md)
 - [Day 3 — V.I.S.I.O.N: monitoring + dashboard](logs/day-03.md)
+- [Day 4 — TV box, lockdown + local AI](logs/day-04.md)
