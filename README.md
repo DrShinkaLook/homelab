@@ -6,6 +6,17 @@ This isn't my first homelab. My old setup peaked at 18 devices, but it got clutt
 
 I'm using it to sharpen my Linux skills, stop paying for streaming, and put good hardware back to work. The long-term goal is to build my own mini datacenter, and maybe one day own a real one.
 
+## 🧭 What I'm Doing Differently
+
+Last time I tried to set up everything at once, and it turned into a mess. This time I'm going one device at a time:
+
+1. Set up one machine and give it a clear job
+2. Test it and make sure it works
+3. Write it down
+4. Move on to the next one
+
+It's slower, but it's way more organized.
+
 ## 📸 The Setup
 
 ![The setup](setup.jpg)
@@ -13,6 +24,40 @@ I'm using it to sharpen my Linux skills, stop paying for streaming, and put good
 
 ![The servers](servers.jpg)
 *The ThinkStation lineup*
+
+### 🔌 The Rewire
+
+![Rewired machines](wiring.jpg)
+*I rewired the whole homelab so cables are easier to trace and swap. Still cleaning up the floor.*
+
+![Oracle micro PC](micro.jpg)
+*One of the Oracle micro PCs*
+
+![Drives and enclosures](drives.jpg)
+*Took the drives out of the OWC enclosures and laid them out with my other spares*
+
+### 📦 Extras + Spare Parts
+
+![Spare parts](spares.jpg)
+*Cases, cables, and parts I've collected over time, some from Facebook Marketplace and some given to me for free*
+
+### The rewire
+
+I rewired the whole lab so every cable is easier to trace, reach, and swap.
+
+![Rewired OptiPlexes and ThinkStation running to the switch](wiring.jpg)
+*Two OptiPlexes and a ThinkStation, all wired back to the switch*
+
+![Oracle MICROS mini PC](oracle-micro.jpg)
+*One of the Oracle micro PCs*
+
+![Hard drives next to the open OWC enclosures](drives.jpg)
+*Drives pulled from the retired OWC enclosures, plus some spares*
+
+### The parts pile
+
+![Spare cases, cables, and parts](spare-parts.jpg)
+*Extra parts I've collected over the years, from Facebook Marketplace finds to stuff people gave me for free*
 
 ## 🧰 Hardware
 
