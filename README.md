@@ -2,11 +2,9 @@
 
 Break was coming up, and instead of doomscrolling and sending out job and internship applications all day, I wanted to spend my time on something that actually makes me happy. Meanwhile I had a closet full of servers and workstations just taking up space, and my parents needed somewhere to store their stuff. So I ran Ethernet all the way up to my room, drilling through the attic framing and down into my wall, and started building.
 
-I'm doing this to learn Linux, stop paying for streaming, and actually put these machines to use. Some of this hardware used to be part of the 18-node setup on my resume. I had to shut it all down and wipe it because we were moving... and then we never moved. So here I am, back at it. The goal is to build my own datacenter, and maybe one day own a real one.
+I'm doing this to learn Linux, stop paying for streaming, and actually put these machines to use. My old setup peaked at 18 devices, but it got cluttered and I never documented any of it, so I wiped everything and started over. This is my first time documenting a build. The goal is to build my own datacenter, and maybe one day own a real one.
 
 ## 📸 The Setup
-
-![Homelab map](homelab-diagram.png)
 
 ![The setup](setup.jpg)
 *OptiPlexes stacked up, the laptop I run everything from, and the switch*
@@ -20,8 +18,8 @@ I'm doing this to learn Linux, stop paying for streaming, and actually put these
 | Device | Qty | Role |
 |---|:-:|---|
 | Lenovo ThinkStation P520 (Xeon, RTX 3060 Ti) | 1 | GPU + media server |
-| Lenovo ThinkStation P520 | 1 | Photos + cameras (PSU fix pending) |
-| Lenovo ThinkStation P510 | 2 | Backups |
+| Lenovo ThinkStation P520 | 1 | Cameras (PSU fix pending) |
+| Lenovo ThinkStation P510 | 2 | Photo server (Immich) + backups |
 | Dell PowerEdge R330 | 1 | Storage server |
 | Dell PowerEdge R630 | 1 | Proxmox VM lab |
 
@@ -36,7 +34,7 @@ I'm doing this to learn Linux, stop paying for streaming, and actually put these
 ### Storage & Network
 | Device | Qty | Role |
 |---|:-:|---|
-| OWC Mercury Elite Pro Dual | 2 | External backup drives |
+| OWC Mercury Elite Pro Dual | 2 | Retired (not detected over USB) |
 | 24-port Ethernet switch | 2 | Network backbone + spare |
 
 ### Workstations & Extras
@@ -55,6 +53,7 @@ I'm doing this to learn Linux, stop paying for streaming, and actually put these
 - **Prometheus + Grafana** monitoring with 15 days of history
 - **Uptime Kuma** uptime alerts + status page
 - **Jellyfin** with NVIDIA hardware transcoding
+- **Immich** photo server with family accounts
 - **TV box**: an old POS terminal turned Jellyfin kiosk
 - **Tunarr** for live-TV-style movie channels
 - **Docker Compose** with GPU passthrough
@@ -68,7 +67,7 @@ I'm doing this to learn Linux, stop paying for streaming, and actually put these
 - [ ] Network-wide ad blocking
 - [ ] Home Assistant
 - [ ] NAS + 3-2-1 backups
-- [ ] Immich (my own Google Photos)
+- [x] Immich (my own Google Photos)
 - [ ] Security cameras
 - [ ] Proxmox lab + self-hosted web server
 - [ ] Learning cluster on the micro PCs
@@ -81,3 +80,5 @@ I'm doing this to learn Linux, stop paying for streaming, and actually put these
 - [Day 2 — Tower: Proxmox on the OptiPlex](logs/day-02.md)
 - [Day 3 — V.I.S.I.O.N: monitoring + dashboard](logs/day-03.md)
 - [Day 4 — TV box, lockdown + local AI](logs/day-04.md)
+- [Day 5 — Photo server, local AI + media player](logs/day-05.md)
+- [Day 6 — Remote access + server hardening](logs/day-06.md)
