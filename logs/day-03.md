@@ -1,10 +1,10 @@
-# Day 3: V.I.S.I.O.N, monitoring + dashboard
+# Day 3: monitoring + dashboard
 
 ## Built
 - `apps` container on Proxmox (Debian 13 LXC + Docker), snapshot before changes
 - **Uptime Kuma**: 8 monitors (servers, Jellyfin, Tunarr, Proxmox, Minecraft) + a public-style status page
 - **Glances** on the P520 feeding live CPU, RAM, GPU, temps, disk, network and top processes
-- **Homepage** dashboard "V.I.S.I.O.N" (Virtual Infrastructure & Storage Operations Node):
+- **Homepage** dashboard:
   - tabs: Command Center · Grafana · Media Center · Network Layout
   - rack-style groups (U1 · p520, U2 · tower), fastfetch-style system card, icon launcher
   - Catppuccin Mocha theme, self-hosted IBM Plex Mono + Departure Mono fonts (no outside calls)

@@ -27,8 +27,8 @@ Today I made my Immich photo server reachable from anywhere and locked the box d
 
 ## Port audit
 - Ran `sudo ss -tulpn` to list everything listening.
-- Only SSH and Immich are reachable from outside — and both are gated by the firewall.
-- Postgres and Redis stay inside the Docker network, not exposed. Clean.
+- SSH is gated by UFW. Immich's port is published by Docker, which bypasses UFW; needs its own rule.
+- Postgres and Redis stay inside the Docker network, not exposed.
 
 ## Family accounts
 - Created two shared Immich accounts: one for my parents (shared across both their phones) and one for my grandparents.
@@ -37,7 +37,7 @@ Today I made my Immich photo server reachable from anywhere and locked the box d
 
 ## Next up
 - Decide on true public access for family (reverse proxy + domain) later, if the tailnet route gets annoying.
-- Repeat the lightweight hardening (SSH keys + auto updates) on my other Linux boxes; skip UFW on the LAN-only machines since the router already blocks inbound.
+- Repeat the lightweight hardening (SSH keys + auto updates) on my other Linux boxes; skip UFW on the LAN-only machines since the router already blocks inbound. *(SUPERSEDED: every host now gets the Ansible baseline, see docs/FAANG_UPGRADES.md)*
 
 ## Notes to self
 - Server reachable two ways now: LAN IP at home, Tailscale IP from anywhere. The Immich app can use the Tailscale address for both.

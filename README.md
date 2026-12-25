@@ -1,23 +1,16 @@
 # 🖥️ Kobi's Homelab
 
-I had a closet full of servers and workstations collecting dust, parents who needed somewhere to store their stuff, and a winter break I didn't want to spend doomscrolling. So I drilled through the attic framing, ran Ethernet down the wall into my room, and started building.
+Break was coming up, and instead of doomscrolling and sending out job and internship applications all day, I wanted to spend my time on something that actually makes me happy. Meanwhile I had a closet full of servers and workstations just taking up space, and my parents needed somewhere to store their stuff. So I ran Ethernet all the way up to my room, drilling through the attic framing and down into my wall, and started building.
 
-This isn't my first homelab. My old setup peaked at 18 devices, but it got cluttered and I never documented any of it, so I wiped everything and started over. I've done most of this before. This time I'm doing it cleaner, doing it better, and writing it all down.
-
-I'm using it to sharpen my Linux skills, stop paying for streaming, and put good hardware back to work. The long-term goal is to build my own mini datacenter, and maybe one day own a real one.
-
-## 🧭 What I'm Doing Differently
-
-Last time I tried to set up everything at once, and it turned into a mess. This time I'm going one device at a time:
-
-1. Set up one machine and give it a clear job
-2. Test it and make sure it works
-3. Write it down
-4. Move on to the next one
-
-It's slower, but it's way more organized.
+I'm doing this to learn Linux, stop paying for streaming, and actually put these machines to use. Some of this hardware used to be part of the 18-node setup on my resume. I had to shut it all down and wipe it because we were moving... and then we never moved. So here I am, back at it. The goal is to build my own datacenter, and maybe one day own a real one.
 
 ## 📸 The Setup
+
+![The wall dashboard](dashboard/wall.png)
+*"KhD // cold aisle", the wall dashboard. Shown with demo numbers*
+
+![Homelab map](homelab-diagram.png)
+*The plan as of Dec 11. What's real today is in [Fleet](docs/FLEET.md)*
 
 ![The setup](setup.jpg)
 *OptiPlexes stacked up, the laptop I run everything from, and the switch*
@@ -25,69 +18,37 @@ It's slower, but it's way more organized.
 ![The servers](servers.jpg)
 *The ThinkStation lineup*
 
-### 🔌 The Rewire
-
-![Rewired machines](wiring.jpg)
-*I rewired the whole homelab so cables are easier to trace and swap. Still cleaning up the floor.*
-
-![Oracle micro PC](micro.jpg)
-*One of the Oracle micro PCs*
-
-![Drives and enclosures](drives.jpg)
-*Took the drives out of the OWC enclosures and laid them out with my other spares*
-
-### 📦 Extras + Spare Parts
-
-![Spare parts](spares.jpg)
-*Cases, cables, and parts I've collected over time, some from Facebook Marketplace and some given to me for free*
-
-### The rewire
-
-I rewired the whole lab so every cable is easier to trace, reach, and swap.
-
-![Rewired OptiPlexes and ThinkStation running to the switch](wiring.jpg)
-*Two OptiPlexes and a ThinkStation, all wired back to the switch*
-
-![Oracle MICROS mini PC](oracle-micro.jpg)
-*One of the Oracle micro PCs*
-
-![Hard drives next to the open OWC enclosures](drives.jpg)
-*Drives pulled from the retired OWC enclosures, plus some spares*
-
-### The parts pile
-
-![Spare cases, cables, and parts](spare-parts.jpg)
-*Extra parts I've collected over the years, from Facebook Marketplace finds to stuff people gave me for free*
-
 ## 🧰 Hardware
 
 ### Servers
 | Device | Qty | Role |
 |---|:-:|---|
 | Lenovo ThinkStation P520 (Xeon, RTX 3060 Ti) | 1 | GPU + media server |
-| Lenovo ThinkStation P520 | 1 | Cameras (PSU fix pending) |
-| Lenovo ThinkStation P510 | 2 | Photo server (Immich) + backups |
-| Dell PowerEdge R330 | 1 | Storage server |
-| Dell PowerEdge R630 | 1 | Proxmox VM lab |
+| Lenovo ThinkStation P510 (Xeon, RTX 3060 Ti) | 1 | Photo server (Immich) |
+| Lenovo ThinkStation P510 | 1 | Spare |
+| Lenovo ThinkStation P520 | 1 | Down, needs a power supply |
+| Dell PowerEdge R330 | 1 | Not set up yet |
+| Dell PowerEdge R630 | 1 | Not set up yet, planned VM lab |
 
 ### Small Nodes
 | Device | Qty | Role |
 |---|:-:|---|
-| Dell OptiPlex 5050 (i5) | 2 | Game server / Home Assistant + sync |
-| Beelink Mini S | 1 | Dashboard + monitoring |
-| Oracle micro PC | 5 | TV box, dashboard screen, learning cluster |
-| Raspberry Pi 3 | 1 | Network-wide ad blocking |
+| Dell OptiPlex 5050 (i5) | 2 | Minecraft server / Proxmox + dashboard |
+| Beelink Mini S | 1 | Spare |
+| Oracle micro PC | 5 | One TV box, four spare |
+| Raspberry Pi 3 | 1 | Ad blocking (planned) |
 
 ### Storage & Network
 | Device | Qty | Role |
 |---|:-:|---|
-| OWC Mercury Elite Pro Dual | 2 | Retired (not detected over USB) |
+| 4TB + 2TB hard drives | 1 each | Photo library + nightly copy |
+| OWC Mercury Elite Pro Dual | 2 | Retired, stopped working over USB |
 | 24-port Ethernet switch | 2 | Network backbone + spare |
 
 ### Workstations & Extras
 | Device | Qty | Role |
 |---|:-:|---|
-| Gaming PC | 1 | Daily driver |
+| Gaming PC (RTX 3060 Ti + 2060) | 1 | Daily driver + local AI |
 | Laptop | 1 | Control station |
 | Monitors | — | Consoles + dashboard display |
 | Amazon Echo Dot (3rd Gen) | 1 | Smart home voice (moving to local voice control) |
@@ -96,11 +57,12 @@ I rewired the whole lab so every cable is easier to trace, reach, and swap.
 
 - **Ubuntu Server** on the P520
 - **Proxmox VE** hypervisor on the Tower (OptiPlex)
-- **V.I.S.I.O.N** dashboard (Homepage) with live stats from Glances
+- **Homepage** dashboard that opens by itself on its own screen at power-on
+- **Immich** photo server for the family, with a nightly second copy
+- **Local AI**: Qwen4-35B on the gaming PC at 21.4 tokens a second
 - **Prometheus + Grafana** monitoring with 15 days of history
 - **Uptime Kuma** uptime alerts + status page
 - **Jellyfin** with NVIDIA hardware transcoding
-- **Immich** photo server with family accounts
 - **TV box**: an old POS terminal turned Jellyfin kiosk
 - **Tunarr** for live-TV-style movie channels
 - **Docker Compose** with GPU passthrough
@@ -113,19 +75,30 @@ I rewired the whole lab so every cable is easier to trace, reach, and swap.
 - [ ] Reverse proxy
 - [ ] Network-wide ad blocking
 - [ ] Home Assistant
-- [ ] NAS + 3-2-1 backups
 - [x] Immich (my own Google Photos)
+- [ ] Restore test, then a photo copy on a second PC
+- [ ] NAS + 3-2-1 backups
 - [ ] Security cameras
 - [ ] Proxmox lab + self-hosted web server
 - [ ] Learning cluster on the micro PCs
-- [ ] Local AI assistant ("Kobai"), testing on the gaming PC
-- [ ] Make it look cool 😎
+- [x] Local AI model running on the gaming PC
+- [ ] Local AI assistant ("Kobai") with tools and voice
+- [x] Make it look cool 😎
+
+## 📚 Docs
+
+- [Master roadmap](docs/MASTER_ROADMAP.md): start here
+- [Questions](docs/QUESTIONS.md): what's still undecided or unchecked
+- [Verification](docs/VERIFICATION.md): how the docs were checked
+- [Fleet](docs/FLEET.md) · [Architecture](docs/ARCHITECTURE.md) · [Runbooks](docs/RUNBOOKS.md) · [Qwen4 runbook](docs/RUNBOOK_qwen4_node.md)
+- [Jarvis stack](docs/JARVIS_STACK.md) · [Production upgrades](docs/FAANG_UPGRADES.md) · [Contradictions](docs/CONTRADICTIONS.md) · [Changelog](docs/CHANGELOG.md)
 
 ## 📓 Build Logs
 
 - [Day 1 — P520 GPU media server](logs/day-01.md)
 - [Day 2 — Tower: Proxmox on the OptiPlex](logs/day-02.md)
-- [Day 3 — V.I.S.I.O.N: monitoring + dashboard](logs/day-03.md)
+- [Day 3 — Monitoring + dashboard](logs/day-03.md)
 - [Day 4 — TV box, lockdown + local AI](logs/day-04.md)
-- [Day 5 — Photo server, local AI + media player](logs/day-05.md)
+- [Day 5 — Photo server, local AI, and a media player](logs/day-05.md)
 - [Day 6 — Remote access + server hardening](logs/day-06.md)
+- [Day 7 — Backup timer, a 35B model at home, and a wall screen](logs/day-07.md)
