@@ -1,8 +1,10 @@
 # 🖥️ Kobi's Homelab
 
-Break was coming up, and instead of doomscrolling and sending out job and internship applications all day, I wanted to spend my time on something that actually makes me happy. Meanwhile I had a closet full of servers and workstations just taking up space, and my parents needed somewhere to store their stuff. So I ran Ethernet all the way up to my room, drilling through the attic framing and down into my wall, and started building.
+I had a closet full of servers and workstations collecting dust, parents who needed somewhere to store their stuff, and a winter break I didn't want to spend doomscrolling. So I drilled through the attic framing, ran Ethernet down the wall into my room, and started building.
 
-I'm doing this to learn Linux, stop paying for streaming, and actually put these machines to use. My old setup peaked at 18 devices, but it got cluttered and I never documented any of it, so I wiped everything and started over. This is my first time documenting a build. The goal is to build my own datacenter, and maybe one day own a real one.
+This isn't my first homelab. My old setup peaked at 18 devices, but it got cluttered and I never documented any of it, so I wiped everything and started over. I've done most of this before. This time I'm doing it cleaner, doing it better, and writing it all down.
+
+I'm using it to sharpen my Linux skills, stop paying for streaming, and put good hardware back to work. The long-term goal is to build my own mini datacenter, and maybe one day own a real one.
 
 ## 📸 The Setup
 
